@@ -1,0 +1,22 @@
+# openab multi-bot orchestrator — sanitized starting template.
+# Copy this file to bots.toml, then use ./bots.sh add. The local bots.toml may
+# contain deployment identifiers and is intentionally gitignored.
+
+[defaults]
+gateway_image      = "ghcr.io/openabdev/openab-gateway:0.1.0"
+openab_binary      = "target/release/openab"
+cloudflared_binary = "cloudflared"
+port_range         = [8080, 8099]
+gateway_platform   = "telegram"
+
+# Example bot entry (replace every value before use):
+# [[bot]]
+# slug              = "example"
+# agent             = "copilot"
+# working_dir       = "/path/to/repository"
+# bot_username      = "example_bot"
+# allowed_users     = ["123456789"]
+# port              = 8080
+# env_file          = "bots/example/env"
+# agent_args        = ["--acp", "--stdio"]
+# agent_inherit_env = ["HOME", "PATH", "USER"]

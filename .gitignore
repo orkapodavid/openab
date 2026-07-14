@@ -10,3 +10,16 @@ config.toml
 CLAUDE.md
 .claude/
 .claude.local.md
+
+# Multi-bot operator-local configuration and runtime state. Commit only the
+# sanitized bots.toml.example template; bots.toml may contain deployment IDs.
+bots.toml
+bots/*/env
+bots/*/config.toml
+bots/*/*.pid
+bots/*/*.cid
+bots/*/*.url
+bots/*/last-error
+bots/*/logs/
+legacy/
+.gstack/
